@@ -6,11 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2256A7582F3164AA005A1CAA /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 2256A7572F3164AA005A1CAA /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		2256A7572F3164AA005A1CAA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		225C75C92F2FDD6C002C771F /* Weather.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Weather.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		2256A7672F320939005A1CAA /* screenshots */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = screenshots;
+			sourceTree = "<group>";
+		};
 		225C75CB2F2FDD6C002C771F /* Weather */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Weather;
@@ -32,6 +42,8 @@
 		225C75C02F2FDD6C002C771F = {
 			isa = PBXGroup;
 			children = (
+				2256A7672F320939005A1CAA /* screenshots */,
+				2256A7572F3164AA005A1CAA /* README.md */,
 				225C75CB2F2FDD6C002C771F /* Weather */,
 				225C75CA2F2FDD6C002C771F /* Products */,
 			);
@@ -61,6 +73,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				2256A7672F320939005A1CAA /* screenshots */,
 				225C75CB2F2FDD6C002C771F /* Weather */,
 			);
 			name = Weather;
@@ -109,6 +122,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2256A7582F3164AA005A1CAA /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
